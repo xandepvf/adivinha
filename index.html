@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adivinha</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="container">
+
+        <section id="start-screen" class="screen active">
+            <p class="subtitle">Pense em um número de 1 a 31.<br>Vou ler a sua mente em apenas 5 passos.</p>
+            <p class="instruction">Concentre-se no seu número e clique em começar.</p>
+            <button id="start-button" class="btn">Começar</button>
+        </section>
+
+        <section id="game-screen" class="screen">
+            <h2 id="question-text" class="question">O seu número está neste cartão?</h2>
+            <div id="card-display" class="card">
+                </div>
+            <div class="button-group">
+                <button data-answer="yes" class="btn yes">Sim</button>
+                <button data-answer="no" class="btn no">Não</button>
+            </div>
+        </section>
+
+        <section id="result-screen" class="screen">
+            <h2 class="result-intro">Sua mente é um livro aberto... O número que você pensou é:</h2>
+            <div id="result-number" class="result-number-display"></div>
+            <div id="result-image" class="result-image-display"></div>
+            <div id="explanation" class="explanation-box">
+                <h3 class="explanation-title">Como eu adivinhei?</h3>
+                <p id="explanation-text" class="explanation-content"></p>
+            </div>
+            <button id="play-again-button" class="btn">Jogar Novamente</button>
+        </section>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
